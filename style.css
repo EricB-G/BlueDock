@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #032245;
+  color: #e0e7ff;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  margin-bottom: 50px;
+}
+
+header h1 {
+  margin-bottom: 8px;
+}
+
+.card {
+  border: 2px solid #e0e7ff;
+  padding-left: 20px;
+  margin: 6px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  border-radius: 8px;
+}
+
+.card p:first-child {
+  margin-bottom: 8px;
+}
+
+
+.resumo {
+  margin-bottom: 60px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.resumo h2 {
+    grid-column: 1 / -1;
+}
+
+.button {
+  background-color: #323b59;
+  color: #e0e7ff;
+  padding: 10px;
+  border: 2px solid #46527a;
+  cursor: pointer;
+  border-radius: 6px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.button:hover {
+  background-color: #3f4b72;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 6px;
+}
+
+input,
+select {
+  background-color: #e0e7ff;
+  color: #032245;
+  border: 2px solid #46527a;
+  padding: 8px 10px;
+  border-radius: 6px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+textarea{
+  background-color: #e0e7ff;
+  color: #032245;
+  border: 2px solid #46527a;
+  padding: 8px 10px;
+  border-radius: 6px;
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+form {
+  margin-top: 30px;
+}
+
+.cadastro,
+.lista {
+  border: 2px solid #e0e7ff;
+  padding: 16px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+}
+
+#total,
+#em-andamento,
+#concluidas {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+form div {
+  margin-bottom: 12px;
+}
+
+.item-operacao {
+  border: 2px solid #46527a;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  background-color: #0a2d57;
+}
+
+.item-operacao p {
+  margin-bottom: 6px;
+}
+
+.item-operacao p:last-child {
+  margin-bottom: 0;
+}
+
+.vazio {
+  color: #c7d2fe;
+}
+
+@media (max-width: 700px) {
+  .resumo {
+    grid-template-columns: 1fr;
+  }
+}
+
+.resumo h2,
+.cadastro h2,
+.lista h2 {
+  margin-bottom: 16px;
+}

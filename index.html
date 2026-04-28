@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlueDock</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+  <body>
+    <header>
+      <h1>BlueDock</h1>
+      <p>Painel de Operações Logísticas</p>
+    </header>
+
+    <main>
+      <section class="resumo">
+        <h2>Resumo</h2>
+        <div class="card">
+        <p>Total</p>
+          <p id="total">0</p>
+        </div>
+        <div class="card">
+        <p>Em andamento</p>
+          <p id="em-andamento">0</p>
+        </div>
+        <div class="card">
+        <p>Concluídas</p>
+          <p id="concluidas">0</p>
+        </div>
+      </section>
+
+      <section class="cadastro">
+        <h2>Nova operação</h2>
+        <form id = "form-operacao">
+          <div>
+          <label for="tipo">Tipo de operação:</label>
+            <select id="tipo">
+              <option value="">Selecione uma opção</option>
+              <option value="Importação">Importação</option>
+              <option value="Cabotagem">Cabotagem</option>
+              <option value="Exportação">Exportação</option>
+          </select>
+          </div>
+          <div>
+          <label for="status">Status:</label>
+            <select id="status">
+              <option value="">Selecione uma opção</option>
+              <option value="Pendente">Pendente</option>
+              <option value="Em andamento">Em andamento</option>
+              <option value="Concluída">Concluída</option>
+              <option value="Travada">Travada</option>
+            </select>
+          </div>
+          <div>
+          <label for="prioridade">Prioridade:</label>
+            <select id="prioridade">
+              <option value="">Selecione uma opção</option>
+              <option value="Baixa">Baixa</option>
+              <option value="Média">Média</option>
+              <option value="Alta">Alta</option>
+            </select>
+          </div>
+          <div>
+          <label for="data">Data</label>
+            <input id="data" type="date">
+          </div>
+          <div>
+          <label for="observacao">Observação</label>
+            <textarea id="observacao" rows="4" placeholder="Digite uma observação (opcional)"></textarea>
+            </div>
+          <button class="button" type="submit">Cadastrar</button>
+        </form>
+      </section>
+            <section class="lista">
+              <h2>Operações cadastradas</h2>
+              <div id = "operacoes-cadastradas">
+                <p class="vazio">Ainda não há operações</p>
+              </div>
+            </section>
+    </main>
+      <script src="script.js"></script>
+  </body>
+</html>
